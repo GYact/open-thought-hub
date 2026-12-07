@@ -7,7 +7,7 @@ One read-only MCP server for everyone who publishes their thought with [Open Tho
 ## Use
 
 ```sh
-claude mcp add --transport http open-thought https://<hub>/mcp
+claude mcp add --transport http open-thought https://openthought.gyact-tech.com/mcp
 ```
 
 | Tool | What it does |
