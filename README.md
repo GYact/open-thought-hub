@@ -24,6 +24,19 @@ claude mcp add --transport http open-thought https://openthought.gyact-tech.com/
 
 The hub reads each site at most once an hour. Your `thought.json` must be on the same host as your well-known file and declare `openThought: "1.x"`. Sites that do not parse are skipped, not guessed.
 
+## What gets listed
+
+A site is added only after the maintainer reads it and merges the pull request. A site is removed when:
+
+- its claims are not the site owner's own (someone else's thought, impersonation, or the template example left as is);
+- it attacks or exposes a specific private person, or calls for violence or discrimination;
+- it no longer parses or is unreachable for a long time;
+- its owner asks.
+
+Each claim belongs to its author. Listing a site does not mean GYact agrees with it. To ask for a removal or a correction, [open an issue](https://github.com/GYact/open-thought-hub/issues).
+
+掲載は管理者が中身を読んでからマージしたものだけです。本人のものでない命題・特定の個人への攻撃や晒し・暴力や差別の扇動・読めない状態が続くサイト・本人の希望は外します。各命題は書いた本人のもので、掲載は GYact がその主張を支持することを意味しません。削除や訂正の依頼は [Issue](https://github.com/GYact/open-thought-hub/issues) へ。
+
 ## License
 
 MIT. The claims belong to their authors under the licenses they publish.

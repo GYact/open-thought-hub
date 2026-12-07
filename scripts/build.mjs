@@ -39,6 +39,7 @@ table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.5rem .4
 ${rows}
 </table>
 <p>Publish yours with the <a href="https://github.com/GYact/open-thought">template</a>, then add your <code>/.well-known/open-thought.json</code> to <a href="https://github.com/GYact/open-thought-hub/blob/main/sites.json">sites.json</a> by pull request.</p>
+<p><small>Each claim belongs to its author; listing a site does not mean GYact agrees with it. Sites are added after review and removed if they are not their owner's own thought, attack a private person, or their owner asks (<a href="https://github.com/GYact/open-thought-hub#what-gets-listed">rules</a>). To request a removal or correction, <a href="https://github.com/GYact/open-thought-hub/issues">open an issue</a>.</small></p>
 </body></html>`,
 );
 const failed = Object.keys(errors);
