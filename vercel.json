@@ -1,0 +1,6 @@
+{
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "public",
+  "functions": { "api/mcp.mjs": { "includeFiles": "sites.json", "maxDuration": 30 } },
+  "rewrites": [{ "source": "/mcp", "destination": "/api/mcp" }]
+}
